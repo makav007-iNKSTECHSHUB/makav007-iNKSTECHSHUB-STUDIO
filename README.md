@@ -1,1 +1,41 @@
-# makav007-iNKSTECHSHUB-STUDIO
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MAHMOOD iNKSTECHSHUB Studio International</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "MAHMOOD iNKSTECHSHUB Studio International",
+      "alternateName": [
+        "iNKSTECHSHUB Studio International",
+        "Émerveiller Design Lab"
+      ],
+      "url": "https://makav007-inkstechshub.github.io/",
+      "sameAs": [
+        "https://ok.ru/profile/910010769171",
+        "https://www.facebook.com/profile.php?id=61563299197167",
+        "https://www.instagram.com/inkstechshub",
+        "https://www.instagram.com/emerveillerdesign.om",
+        "https://x.com/inkstechshub",
+        "https://vk.com/mahmood_inkstechshub_photography",
+        "https://youtube.com/@emer_veiller",
+        "https://bsky.app/profile/inkstechshub.bsky.social",
+        "https://www.linkedin.com/in/inkstechshub-studio-international-725462359",
+        "https://www.reddit.com/r/inkstechshub/",
+        "https://www.behance.net/inkstechshub",
+        "https://www.tiktok.com/@inkstechshub",
+        "https://fstoppers.com/profile/inkstechshub",
+        "https://www.pinterest.com/inkstechshub",
+        "https://t.me/inkstechshub",
+        "https://www.threads.net/@inkstechshub"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <h1>MAHMOOD iNKSTECHSHUB Studio International</h1>
+    <p>Official Digital Identity Index</p>
+</body>
+</html>
